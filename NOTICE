@@ -1,0 +1,16 @@
+Inola SDK for Python
+Copyright (c) 2026 Inola
+
+Origin
+------
+Portions of this software are derived from typesafe-sdk
+(https://github.com/typesafe-ai/typesafe-sdk-python, MIT License). Their copyright
+line and the MIT permission notice are in LICENSE. The names TypeSafe and Jev belong
+to their owner; they appear here only to say where the code comes from, and this
+package is not made, endorsed or supported by them.
+
+Third-party software
+--------------------
+The package depends on libraries that keep their own licenses and are not bundled:
+pydantic, pydantic-core, anyio, httpx2, tenacity, truststore,
+typing-extensions (MIT, BSD-3-Clause, Apache-2.0, PSF-2.0).
